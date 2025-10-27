@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Cat Cute</string>
+    <string name="title_activity_main">Cat Cute</string>
+    <string name="package_name">com.annejhack.kittymerge</string>
+    <string name="custom_url_scheme">com.annejhack.kittymerge</string>
+</resources>

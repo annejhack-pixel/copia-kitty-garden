@@ -1,0 +1,397 @@
+import { ShopItem, FurnitureType, ClothingType } from '@/types/inventory';
+
+export const FURNITURE_ITEMS: ShopItem[] = [
+  // TV/Monitor
+  {
+    id: 'tv-simple',
+    name: 'TV Simples',
+    type: 'plant-simple' as FurnitureType,
+    category: 'furniture',
+    rarity: 'common',
+    price: 50,
+    currency: 'coins',
+    description: 'Uma TV básica e fofa',
+    isUnlocked: false,
+  },
+  {
+    id: 'tv-cute',
+    name: 'TV Fofa',
+    type: 'plant-cute' as FurnitureType,
+    category: 'furniture',
+    rarity: 'cute',
+    price: 150,
+    currency: 'coins',
+    description: 'TV coral com coração rosa',
+    isUnlocked: false,
+  },
+  {
+    id: 'tv-magic',
+    name: 'TV Mágica',
+    type: 'plant-magic' as FurnitureType,
+    category: 'furniture',
+    rarity: 'magic',
+    price: 50,
+    currency: 'gems',
+    description: 'TV encantada que brilha',
+    isUnlocked: false,
+  },
+  
+  // Mancebo/Cabideiro
+  {
+    id: 'hanger-simple',
+    name: 'Cabideiro Simples',
+    type: 'lamp-simple' as FurnitureType,
+    category: 'furniture',
+    rarity: 'common',
+    price: 40,
+    currency: 'coins',
+    description: 'Um cabideiro básico',
+    isUnlocked: false,
+  },
+  {
+    id: 'hanger-cute',
+    name: 'Cabideiro Fofo',
+    type: 'lamp-cute' as FurnitureType,
+    category: 'furniture',
+    rarity: 'cute',
+    price: 120,
+    currency: 'coins',
+    description: 'Cabideiro amarelo com chapéu',
+    isUnlocked: false,
+  },
+  {
+    id: 'hanger-magic',
+    name: 'Cabideiro Mágico',
+    type: 'lamp-magic' as FurnitureType,
+    category: 'furniture',
+    rarity: 'magic',
+    price: 40,
+    currency: 'gems',
+    description: 'Cabideiro encantado',
+    isUnlocked: false,
+  },
+  
+  // Quadros
+  {
+    id: 'frame-simple',
+    name: 'Quadro Simples',
+    type: 'chair-simple' as FurnitureType,
+    category: 'furniture',
+    rarity: 'common',
+    price: 30,
+    currency: 'coins',
+    description: 'Quadro amarelo básico',
+    isUnlocked: false,
+  },
+  {
+    id: 'frame-cute',
+    name: 'Quadro Fofo',
+    type: 'chair-cute' as FurnitureType,
+    category: 'furniture',
+    rarity: 'cute',
+    price: 80,
+    currency: 'coins',
+    description: 'Quadro com estrela kawaii',
+    isUnlocked: false,
+  },
+  
+  // Tapete
+  {
+    id: 'rug-simple',
+    name: 'Tapete Simples',
+    type: 'rug-simple' as FurnitureType,
+    category: 'furniture',
+    rarity: 'common',
+    price: 60,
+    currency: 'coins',
+    description: 'Tapete básico',
+    isUnlocked: false,
+  },
+  {
+    id: 'rug-cute',
+    name: 'Tapete Fofo',
+    type: 'rug-cute' as FurnitureType,
+    category: 'furniture',
+    rarity: 'cute',
+    price: 180,
+    currency: 'coins',
+    description: 'Tapete lilás arredondado',
+    isUnlocked: false,
+  },
+  {
+    id: 'rug-magic',
+    name: 'Tapete Mágico',
+    type: 'rug-magic' as FurnitureType,
+    category: 'furniture',
+    rarity: 'magic',
+    price: 60,
+    currency: 'gems',
+    description: 'Tapete mágico brilhante',
+    isUnlocked: false,
+  },
+  
+  // Sofá
+  {
+    id: 'sofa-simple',
+    name: 'Sofá Simples',
+    type: 'bed-simple' as FurnitureType,
+    category: 'furniture',
+    rarity: 'common',
+    price: 100,
+    currency: 'coins',
+    description: 'Sofá básico',
+    isUnlocked: false,
+  },
+  {
+    id: 'sofa-cute',
+    name: 'Sofá Fofo',
+    type: 'bed-cute' as FurnitureType,
+    category: 'furniture',
+    rarity: 'cute',
+    price: 300,
+    currency: 'coins',
+    description: 'Sofá verde-água com almofadas',
+    isUnlocked: false,
+  },
+  {
+    id: 'sofa-magic',
+    name: 'Sofá Mágico',
+    type: 'bed-magic' as FurnitureType,
+    category: 'furniture',
+    rarity: 'magic',
+    price: 100,
+    currency: 'gems',
+    description: 'Sofá encantado brilhante',
+    isUnlocked: false,
+  },
+  
+  // Mesa de Centro
+  {
+    id: 'table-simple',
+    name: 'Mesa Simples',
+    type: 'table-simple' as FurnitureType,
+    category: 'furniture',
+    rarity: 'common',
+    price: 70,
+    currency: 'coins',
+    description: 'Mesa de centro básica',
+    isUnlocked: false,
+  },
+  {
+    id: 'table-cute',
+    name: 'Mesa Fofa',
+    type: 'table-cute' as FurnitureType,
+    category: 'furniture',
+    rarity: 'cute',
+    price: 200,
+    currency: 'coins',
+    description: 'Mesa amarela com tampo verde-água',
+    isUnlocked: false,
+  },
+  {
+    id: 'table-magic',
+    name: 'Mesa Mágica',
+    type: 'table-magic' as FurnitureType,
+    category: 'furniture',
+    rarity: 'magic',
+    price: 70,
+    currency: 'gems',
+    description: 'Mesa mágica brilhante',
+    isUnlocked: false,
+  },
+  
+  // Rádio
+  {
+    id: 'radio-simple',
+    name: 'Rádio Simples',
+    type: 'chair-simple' as FurnitureType,
+    category: 'furniture',
+    rarity: 'common',
+    price: 50,
+    currency: 'coins',
+    description: 'Rádio básico',
+    isUnlocked: false,
+  },
+  {
+    id: 'radio-cute',
+    name: 'Rádio Fofo',
+    type: 'chair-cute' as FurnitureType,
+    category: 'furniture',
+    rarity: 'cute',
+    price: 150,
+    currency: 'coins',
+    description: 'Rádio arredondado pastel',
+    isUnlocked: false,
+  },
+  {
+    id: 'radio-magic',
+    name: 'Rádio Mágico',
+    type: 'chair-magic' as FurnitureType,
+    category: 'furniture',
+    rarity: 'magic',
+    price: 50,
+    currency: 'gems',
+    description: 'Rádio mágico que toca músicas encantadas',
+    isUnlocked: false,
+  },
+];
+
+export const CLOTHING_ITEMS: ShopItem[] = [
+  // Hats
+  {
+    id: 'hat-basic',
+    name: 'Chapéu Básico',
+    type: 'hat-basic' as ClothingType,
+    category: 'clothing',
+    rarity: 'common',
+    price: 80,
+    currency: 'coins',
+    description: 'Um chapéu simples e elegante',
+    isUnlocked: false,
+  },
+  {
+    id: 'hat-cute',
+    name: 'Chapéu Fofo',
+    type: 'hat-cute' as ClothingType,
+    category: 'clothing',
+    rarity: 'cute',
+    price: 200,
+    currency: 'coins',
+    description: 'Um chapéu com orelhinhas de gatinho',
+    isUnlocked: false,
+  },
+  {
+    id: 'hat-magic',
+    name: 'Chapéu Mágico',
+    type: 'hat-magic' as ClothingType,
+    category: 'clothing',
+    rarity: 'magic',
+    price: 3,
+    currency: 'gems',
+    description: 'Um chapéu de bruxa kawaii que brilha',
+    isUnlocked: false,
+  },
+  
+  // Glasses
+  {
+    id: 'glasses-basic',
+    name: 'Óculos Básico',
+    type: 'glasses-basic' as ClothingType,
+    category: 'clothing',
+    rarity: 'common',
+    price: 60,
+    currency: 'coins',
+    description: 'Óculos simples para ficar intelectual',
+    isUnlocked: false,
+  },
+  {
+    id: 'glasses-cute',
+    name: 'Óculos Fofo',
+    type: 'glasses-cute' as ClothingType,
+    category: 'clothing',
+    rarity: 'cute',
+    price: 150,
+    currency: 'coins',
+    description: 'Óculos cor-de-rosa em formato de coração',
+    isUnlocked: false,
+  },
+  {
+    id: 'glasses-magic',
+    name: 'Óculos Mágico',
+    type: 'glasses-magic' as ClothingType,
+    category: 'clothing',
+    rarity: 'magic',
+    price: 4,
+    currency: 'gems',
+    description: 'Óculos que fazem os olhos brilharem',
+    isUnlocked: false,
+  },
+  
+  // Bows
+  {
+    id: 'bow-basic',
+    name: 'Laço Básico',
+    type: 'bow-basic' as ClothingType,
+    category: 'clothing',
+    rarity: 'common',
+    price: 50,
+    currency: 'coins',
+    description: 'Um laço simples e delicado',
+    isUnlocked: false,
+  },
+  {
+    id: 'bow-cute',
+    name: 'Laço Fofo',
+    type: 'bow-cute' as ClothingType,
+    category: 'clothing',
+    rarity: 'cute',
+    price: 120,
+    currency: 'coins',
+    description: 'Um laço gigante super kawaii',
+    isUnlocked: false,
+  },
+  {
+    id: 'bow-magic',
+    name: 'Laço Mágico',
+    type: 'bow-magic' as ClothingType,
+    category: 'clothing',
+    rarity: 'magic',
+    price: 3,
+    currency: 'gems',
+    description: 'Um laço que muda de cor magicamente',
+    isUnlocked: false,
+  },
+];
+
+export const COLEGA_REACTIONS = {
+  'welcome-house': [
+    "Bem-vindo à minha casinha! Ainda cabe muita fofura aqui! 🏠✨",
+    "Miau! Que bom que você veio me visitar! 😸",
+    "Esta é minha casinha fofa! Vamos decorar juntos? 🐾"
+  ],
+  'welcome-closet': [
+    "Hmm, qual roupinha combina comigo hoje? 👗✨",
+    "Miau! Hora de ficar ainda mais fofo! 😺",
+    "Tantas roupinhas fofas para escolher! 🎀"
+  ],
+  'furniture-common': [
+    "Obaaa! Agora minha sala ficou ainda mais aconchegante! 😊",
+    "Que móvel fofo! Muito obrigado! 🐱",
+    "Miau! Perfeito para minha casinha! ✨"
+  ],
+  'furniture-cute': [
+    "Obaaa! Agora minha sala ficou ainda mais aconchegante! 😍",
+    "Que móvel super fofo! Estou apaixonado! 💕",
+    "Miau miau! Isso deixou tudo mais kawaii! 🌸"
+  ],
+  'furniture-magic': [
+    "Uauuu! Agora minha sala brilha com magia fofinha! ⭐✨",
+    "Incrível! Sinto a magia kawaii no ar! 🎀🔮",
+    "Miau! Que móvel mágico e deslumbrante! 🌟"
+  ],
+  'clothing-common': [
+    "Ebaaa! Estou muito fashion agora! 😎",
+    "Que roupinha legal! Obrigado! 👔",
+    "Miau! Ficou perfeito em mim! ✨"
+  ],
+  'clothing-cute': [
+    "Ebaaa! Estou muito fashion agora! 😍💕",
+    "Que roupinha fofa! Me sinto um gatinho de revista! 📸",
+    "Miau miau! Agora estou 100% kawaii! 🎀"
+  ],
+  'clothing-magic': [
+    "Uauuu! Estou brilhando de tanta fofura mágica! ⭐✨",
+    "Que roupinha encantada! Me sinto um gatinho mágico! 🔮",
+    "Miau! Posso sentir o poder kawaii correndo pelas minhas patinhas! 🌟"
+  ],
+  'insufficient-coins': [
+    "Oh não… preciso juntar mais moedinhas fofas… 💔😿",
+    "Miau… minhas economias não chegam… 💰😢",
+    "Preciso trabalhar mais na fazendinha! 🐾💪"
+  ],
+  'insufficient-gems': [
+    "Hmm… vou precisar de mais diamantes mágicos para isso! 💎✨",
+    "Esses itens mágicos são caros… mas valem a pena! 🔮😅",
+    "Miau! Preciso de mais gemas brilhantes! 💎🌟"
+  ]
+};

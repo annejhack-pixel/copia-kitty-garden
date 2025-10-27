@@ -1,0 +1,226 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Cat Cute Kawaii Design System 🐾
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Kawaii Pastel Colors */
+    --kawaii-pink: 349 100% 88%;        /* #FFC1CC */
+    --kawaii-yellow: 54 100% 82%;       /* #FFF2A6 */
+    --kawaii-mint: 144 76% 85%;         /* #C0F8D1 */
+    --kawaii-blue: 208 100% 89%;        /* #C7E9FF */
+    --kawaii-purple: 270 100% 91%;      /* #E7C6FF */
+    
+    /* Game UI Colors */
+    --background: 144 76% 95%;           /* Very light mint */
+    --foreground: 220 13% 18%;          /* Dark blue-gray */
+    
+    --game-board: 349 100% 96%;         /* Very light pink */
+    --game-tile: 0 0% 100%;             /* Pure white */
+    --game-tile-hover: 349 100% 92%;   /* Light pink */
+    
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 18%;
+    
+    --primary: 349 100% 88%;            /* Kawaii pink */
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 270 100% 91%;          /* Kawaii purple */
+    --secondary-foreground: 220 13% 18%;
+    
+    --accent: 208 100% 89%;             /* Kawaii blue */
+    --accent-foreground: 220 13% 18%;
+    
+    --success: 144 76% 85%;             /* Kawaii mint */
+    --success-foreground: 220 13% 18%;
+    
+    --warning: 54 100% 82%;             /* Kawaii yellow */
+    --warning-foreground: 220 13% 18%;
+    
+    --muted: 270 50% 96%;
+    --muted-foreground: 220 13% 45%;
+    
+    --border: 349 50% 90%;
+    --input: 0 0% 100%;
+    --ring: 349 100% 88%;
+    
+    /* Kawaii Gradients */
+    --gradient-kawaii: linear-gradient(135deg, hsl(var(--kawaii-pink)), hsl(var(--kawaii-purple)));
+    --gradient-game: linear-gradient(180deg, hsl(var(--kawaii-blue)), hsl(var(--kawaii-mint)));
+    --gradient-coin: linear-gradient(135deg, hsl(var(--kawaii-yellow)), hsl(54 80% 70%));
+    --gradient-gem: linear-gradient(135deg, hsl(var(--kawaii-purple)), hsl(270 80% 75%));
+    
+    /* Kawaii Shadows */
+    --shadow-kawaii: 0 8px 25px -8px hsl(var(--kawaii-pink) / 0.3);
+    --shadow-sparkle: 0 0 20px hsl(var(--kawaii-yellow) / 0.5);
+    --shadow-tile: 0 4px 12px -4px hsl(220 13% 18% / 0.15);
+    
+    /* Animation Values */
+    --bounce-kawaii: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --transition-kawaii: all 0.3s var(--bounce-kawaii);
+    
+    --radius: 1rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    background: var(--gradient-game);
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  /* Kawaii Game Styles */
+  .game-board {
+    background: hsl(var(--game-board));
+    border: 3px solid hsl(var(--kawaii-pink));
+    box-shadow: var(--shadow-kawaii);
+  }
+  
+  .game-tile {
+    background: hsl(var(--game-tile));
+    border: 2px solid hsl(var(--border));
+    transition: var(--transition-kawaii);
+    box-shadow: var(--shadow-tile);
+  }
+  
+  .game-tile:hover {
+    background: hsl(var(--game-tile-hover));
+    transform: scale(1.05);
+    box-shadow: var(--shadow-kawaii);
+  }
+  
+  .kawaii-button {
+    background: var(--gradient-kawaii);
+    border: 2px solid hsl(var(--kawaii-pink));
+    color: hsl(var(--primary-foreground));
+    transition: var(--transition-kawaii);
+    box-shadow: var(--shadow-kawaii);
+  }
+  
+  .kawaii-button:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: var(--shadow-sparkle);
+  }
+  
+  .resource-coin {
+    background: var(--gradient-coin);
+    color: hsl(var(--warning-foreground));
+    box-shadow: 0 4px 12px hsl(var(--kawaii-yellow) / 0.4);
+  }
+  
+  .resource-gem {
+    background: var(--gradient-gem);
+    color: hsl(var(--secondary-foreground));
+    box-shadow: 0 4px 12px hsl(var(--kawaii-purple) / 0.4);
+  }
+
+  .resource-energy {
+    background: linear-gradient(to right, hsl(var(--kawaii-yellow)), hsl(var(--kawaii-mint)));
+    @apply text-foreground shadow-lg;
+  }
+  
+  .kawaii-bounce {
+    animation: kawaii-bounce 0.6s var(--bounce-kawaii);
+  }
+  
+  .kawaii-sparkle {
+    animation: kawaii-sparkle 1s ease-in-out infinite alternate;
+  }
+  
+  .merge-animation {
+    animation: merge-pop 0.4s var(--bounce-kawaii);
+  }
+}
+
+@layer utilities {
+  .kawaii-gradient {
+    background: var(--gradient-kawaii);
+  }
+  
+  .game-gradient {
+    background: var(--gradient-game);
+  }
+}
+
+/* Kawaii Animations */
+@keyframes kawaii-bounce {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2) rotate(5deg); }
+  100% { transform: scale(1); }
+}
+
+@keyframes kawaii-sparkle {
+  from { filter: brightness(1) drop-shadow(0 0 5px hsl(var(--kawaii-yellow) / 0.5)); }
+  to { filter: brightness(1.2) drop-shadow(0 0 15px hsl(var(--kawaii-yellow) / 0.8)); }
+}
+
+@keyframes merge-pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.4) rotate(10deg); }
+  100% { transform: scale(1); }
+}
